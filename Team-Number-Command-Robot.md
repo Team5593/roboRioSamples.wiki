@@ -34,3 +34,6 @@ Things I discovered along the way.
 
 * **The [OutlineViewer](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255424-verifying-smartdashboard-is-working) Java application is very handy for monitoring NetworkTables**. The OutlineViewer .jar file is located in the tools directory of the wpilib download (which I currently can't find the link for). 
 
+* There are a LOT of SmartDashboard options out there. Unfortunately at this stage they all seem to be "cutting edge" and take some effort to build, understand and use. Ideally the default LabVIEW Dashboard would just work for basic scenarios but that aside it's likely one of the new dashboards on the block will become the defacto in the next year or two provided the FRC software suite doesn't undergo anything too radical. 
+
+ * Default LAbVIEW Dashboard
