@@ -18,4 +18,6 @@ Below this is a brain dump of the major stumbling blocks I had along the way. Ul
 
 The SmartDashboard I was able to get working was [DotNetDash from robotdotnet](https://github.com/robotdotnet/DotNetDash). It's hot off the presses but I was able to mess around with it enough to be able to display controls and have the ones linked to the robot commands do something when clicked.
 
+In the image below the usable DotNetDash is on the left and clicking on the checkboxes indicated by the red arrows will cause the appropriate commands to be executed in the C++ roboRio program. The dashbaord on the right is the default C++ dashboard that comes with the FRC Driver Station (still haven't worked out the difference between the Java and C++ versions).
+
 ![SmartDashbaord Screenshot](http://tinyurl.com/jc9dg24)
