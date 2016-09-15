@@ -12,3 +12,4 @@ The [C++ source code](https://github.com/Team5593/roboRioSamples/tree/master/Tea
 
 ### SmartDashboard
 
+Working with the SmartDashboard was challenging. Bearing in mind that this was my first real attempt at writing a robot program for the roboRio I did expect a high learning curve but I had envisaged writing the robot program would be the most challenging whereas in fact understanding the [FRC Driver Station](http://wpilib.screenstepslive.com/s/4485/m/13503/l/599677-frc-driver-station-powered-by-ni-labview), the SmartDashboard, [NetworkTables](https://github.com/wpilibsuite/ntcore) and how they all fitted together was a much bigger challenge.
