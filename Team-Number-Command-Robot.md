@@ -12,4 +12,9 @@ The [C++ source code](https://github.com/Team5593/roboRioSamples/tree/master/Tea
 
 ### SmartDashboard
 
-Working with the SmartDashboard was challenging. Bearing in mind that this was my first real attempt at writing a robot program for the roboRio I did expect a high learning curve but I had envisaged writing the robot program would be the most challenging whereas in fact understanding the [FRC Driver Station](http://wpilib.screenstepslive.com/s/4485/m/13503/l/599677-frc-driver-station-powered-by-ni-labview), the SmartDashboard, [NetworkTables](https://github.com/wpilibsuite/ntcore) and how they all fitted together was a much bigger challenge.
+Working with the SmartDashboard was challenging. Bearing in mind that this was my first real attempt at writing a robot program for the roboRio I did expect a high learning curve but I had envisaged writing the robot program would be the most difficult part whereas in fact understanding the [FRC Driver Station](http://wpilib.screenstepslive.com/s/4485/m/13503/l/599677-frc-driver-station-powered-by-ni-labview), the SmartDashboard, [NetworkTables](https://github.com/wpilibsuite/ntcore) and how they all fitted together was a much bigger challenge.
+
+Below this is a brain dump of the major stumbling blocks I had along the way. Ultimately I was able to achieve my aim of being able to do point and click testing from a SmartDashboard of the C++ robot program commands. Very surprisingly I had to try out half a dozen different SmartDashboards before I found one that was workable. Before I started this exercise I hadn't realised just what a state of flux the SmartDashboard situation is in.
+
+The SmartDashboard I was able to get working was [DotNetDash from robotdotnet](https://github.com/robotdotnet/DotNetDash). It's hot off the presses but I was able to mess around with it enough to be able to display controls and have the ones linked to the robot commands do something when clicked.
+
