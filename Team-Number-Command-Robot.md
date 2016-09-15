@@ -18,3 +18,4 @@ Below this is a brain dump of the major stumbling blocks I had along the way. Ul
 
 The SmartDashboard I was able to get working was [DotNetDash from robotdotnet](https://github.com/robotdotnet/DotNetDash). It's hot off the presses but I was able to mess around with it enough to be able to display controls and have the ones linked to the robot commands do something when clicked.
 
+![SmartDashbaord Screenshot](http://tinyurl.com/jc9dg24)
