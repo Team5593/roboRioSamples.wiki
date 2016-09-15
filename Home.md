@@ -6,3 +6,5 @@ The robot program is not very useful and it's only functionality is to display d
 
 The main point of the program is to demonstrate how Command and Subsystem objects get wired up with a Command Based robot program and just as importantly how the commands can be efficiently tested from a [SmartDashboard](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255407-getting-started-with-the-smartdashboard).
 
+[Details.](https://github.com/Team5593/roboRioSamples/wiki/Team-Number-Command-Robot)
+
