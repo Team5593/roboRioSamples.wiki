@@ -36,6 +36,13 @@ Things I discovered along the way.
 
 * **There are a LOT of SmartDashboard options out there**. Unfortunately at this stage they all seem to be "cutting edge" and take some effort to build, understand and use. Ideally the default LabVIEW Dashboard would just work for basic scenarios but that aside it's likely one of the new dashboards on the block will become the defacto in the next year or two provided the FRC software suite doesn't undergo anything too radical. 
 
- * [Driver Station LabVIEW Dashboard](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144977?data-resolve-url=true&data-manual-id=24192)
- * [Driver Station Java/C++ SmartDashboard](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255407-getting-started-with-the-smartdashboard)Java/C++ 
- * [SmartDashboard SFX](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255406-the-new-smartdashboard-sfx)
+ Default options included with FRC Software Distribution:
+
+ * [Driver Station LabVIEW Dashboard](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144977?data-resolve-url=true&data-manual-id=24192),
+ * [Driver Station Java/C++ SmartDashboard](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255407-getting-started-with-the-smartdashboard),
+ * [SmartDashboard SFX](http://wpilib.screenstepslive.com/s/4485/m/26401/l/255406-the-new-smartdashboard-sfx).
+
+ Others:
+ * [DotNetDash C#](https://github.com/robotdotnet/DotNetDash),
+ * [SmartDashboard.js javascript](https://github.com/erikuhlmann/SmartDashboard.js),
+ * [FRCDashboard javascript](https://github.com/FRCDashboard/FRCDashboard).
