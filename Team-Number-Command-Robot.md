@@ -21,3 +21,11 @@ The SmartDashboard I was able to get working was [DotNetDash from robotdotnet](h
 In the image below the usable DotNetDash is on the left and clicking on the checkboxes indicated by the red arrows will cause the appropriate commands to be executed in the C++ roboRio program. The dashbaord on the right is the default C++ dashboard that comes with the FRC Driver Station (still haven't worked out the difference between the Java and C++ versions).
 
 ![SmartDashbaord Screenshot](http://tinyurl.com/jc9dg24)
+
+### Brain Dump
+
+Things I discovered along the way.
+
+* The [LabVIEW Dashboard](http://wpilib.screenstepslive.com/s/4485/m/24192/l/144977?data-resolve-url=true&data-manual-id=24192) is a heart breaker. It's by far the best looking of any of the SmartDashboards I've looked at and has panels and controls for all the things I needed. But I couldn't work out how to do things like [set options for the autonomous chooser](https://www.chiefdelphi.com/forums/showthread.php?t=149799) or add commands to the table in the command tab. I did have a quick look at the LabVIEW source for the SmartDashboard but wasn't able to work it out. I'd originally assumed that calling the SmartDashboard methods from the C++ program would add items to the LV Dashboard but in the end all I could get working was changing a few label names/ I'm assuming either something's broken or the LV SmartDashboard is a shell application that needs to be enhanced with LabVIEW to add the extra options to the controls.
+
+* 
