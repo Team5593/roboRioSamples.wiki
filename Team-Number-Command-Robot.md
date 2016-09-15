@@ -1,3 +1,5 @@
+_Originally written on 15 Sep 2016._
+
 The Team Number Command Robot is an example of a [C++ Command Based](http://wpilib.screenstepslive.com/s/4485/m/13810/c/88685) Robot program that uses the [WPILibC++](http://first.wpi.edu/FRC/roborio/release/docs/cpp/).
 
 The robot program is not very useful and it's only functionality is to display digits on a 4 segment LED display. The program uses the roboRio PWM pins to set the LED segments and the DIO pins to control which of the segments to display (the LED display can only have a single of the four digits at any one time).
